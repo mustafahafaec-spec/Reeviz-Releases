@@ -1,97 +1,37 @@
-﻿# Reeviz v0.3.5
+# Reeviz v0.4.0
 
-Reeviz is an Autodesk Revit add-in for **model coordination, RVT link management, NWC export workflows, and working with Neevis/Navisworks clash data directly inside Revit**.
-
-**Release source version:** v0.3.5
+Reeviz is an Autodesk Revit add-in for model coordination, link management, Navisworks export, BIM quality auditing, parameter management and COBie data extraction.
 
 ## Compatibility
 
-- Autodesk Revit 2021
-- Autodesk Revit 2022
-- Autodesk Revit 2023
-- Autodesk Revit 2024
-- Autodesk Revit 2025
-- Autodesk Revit 2026
-- Windows x64
+- Autodesk Revit 2021–2026 on Windows x64.
+- Revit 2021–2024: .NET Framework 4.8; Revit 2025: .NET 8; Revit 2026: modern Windows runtime target (default .NET 10).
+- Dedicated Revit 2025.5 compatibility is not claimed.
+- Portal: compatible Neevis version **v1.11.4**.
 
-**Compatibility note:** Reeviz v0.3.5 retains the .NET 10 source-target correction required for the Revit 2026.5 managed API generation. Revit 2025.5 also moved to the .NET 10 API generation, but the Revit 2025 project remains on its .NET 8 target; dedicated Revit 2025.5 compatibility is therefore not claimed for this release.
+## Reeviz tools
 
-## Release highlights in v0.3.5
+| Tool | Purpose |
+| --- | --- |
+| Portal | Connect Revit and Navisworks, transfer temporary coordination geometry or permanent Direct Shapes, Masses and native Floors. Point Cloud and native Ducts, Pipes and Conduits are BETA. |
+| ProLink | Add, organize, reload and replace RVT links from local files, Autodesk cloud sources and Desktop Connector; manage placement, worksets and link metadata. |
+| NWCGo | Prepare 3D views, export NWC files across multiple models, manage export profiles and scheduled tasks. |
+| Auditor | Audit model quality, parameters and families using configurable weighted criteria and exportable findings. |
+| ParaKit | Manage shared, project and family parameters, category bindings, and Excel/TXT import/export workflows. |
+| ParaFill (BETA) | Fill existing parameters using reusable selection pools, profiles, Excel and supported equation/room/key workflows. |
+| COBie Extractor (BETA) | Configure COBie setups, map parameters and create or append structured Excel workbooks. |
 
-- **Reeviz ribbon:** Analyzer, Portal, ProLink, NWCGo, and About Reeviz now use a consistent hover-description format: a concise action-oriented summary followed by a longer explanation.
-- **Reeviz ribbon:** Removed developer attribution from the NWCGo hover description. Developer credits remain in About Reeviz.
-- **Portal (BETA):** Retains the current standalone, taskbar-recoverable window with user-controlled Pin/Unpin and one-line model-name display from the latest v0.3.4 maintenance source.
-- **Existing tools:** No changes to tool commands, model data, settings, licensing, or transfer/export behavior.
+Beta features are available for wider testing. Review results on appropriate project copies before relying on them for production deliverables.
 
-See `Release Notes/RELEASE_NOTES_v0.3.5.md` for the release summary and known limitations.
+New Profile (+) creates a separate named configuration without overwriting an existing profile. Auditor starts with default criteria; COBie creates a new setup; ParaFill, ParaKit and NWCGo save the current configuration/import rows into a new profile.
 
-## Reeviz Tools
+## Installation
 
-### ProLink
-
-**Use ProLink to add, organize, update, and manage RVT links in the current Revit project.**
-
-Key capabilities include:
-
-- Add RVT links from local files, supported Autodesk cloud sources, or Autodesk Desktop Connector.
-- Choose link positioning, Overlay / Attachment behavior, and worksets.
-- Review loaded, unloaded, changed, and pending links.
-- Reload, unload, duplicate, remove, purge, or use **Reload From** to replace an existing source.
-- Manage Shared Sites and persistent link groups.
-- Export/import Reeviz link setup metadata.
-- Use **Smart Find**, **Alert Me**, and **Check Updates** for supported replacement/update workflows.
-
-### NWCGo
-
-**Use NWCGo to prepare configured Revit views and export Navisworks NWC files from multiple Revit model sources in one batch.**
-
-Key capabilities include:
-
-- Local, Autodesk cloud, and Desktop Connector model sources.
-- Persistent export profiles and per-row view/template/scope configuration.
-- Multi-model batch processing with fault-tolerant logging and progress feedback.
-- Per-row/bulk naming, copy/paste settings, sorting and group ordering.
-- Excel round-trip editing for NWC rows.
-- Scheduled Once/Repeated unattended exports with task history and logs.
-- Optional reference-model workflows and lightweight preparation modes.
-
-### Analyzer [BETA]
-
-**Use Analyzer to review Neevis clash-coordination data directly inside Revit.**
-
-Analyzer provides:
-
-- Clash Summary, Clashes Table, Clashes Matrix, Priority Items, Clashes List and Workspace views.
-- Filtering to the current Revit model or selected elements.
-- Clash review/approval/comment/assignment workflows where supported by the loaded Workspace.
-- Item A / Item B inspection, table-value copy, Excel export and coordination-view creation.
-- Link Mode / Portal Mode behavior and configurable clash appearance.
-- **Reset View** cleanup of Analyzer-applied visibility/filter/appearance changes.
-
-### Portal [BETA]
-
-**Use Portal to bring the relevant part of a Navisworks federation into the current Revit view for coordination reference.**
-
-Typical workflow:
-
-1. Open the coordinated Revit/Navisworks models.
-2. Open Portal in Reeviz and establish the required Revit 3D Section Box.
-3. Refresh the current coordination scope.
-4. Review returned source models and visibility/color options.
-5. Transfer/update the required coordination geometry.
-6. Use **Clear Portal** when the temporary geometry is no longer required.
-
-Portal includes source visibility/color controls, original-color support, transfer/update behavior, and managed cleanup before supported persistence operations.
+Obtain the Reeviz v0.4.0 installer from the [official release repository](https://github.com/mustafahafaec-spec/Reeviz-Releases) when available. Choose the supported Revit versions installed on your computer. Reeviz uses per-host, side-by-side installation; restart Revit to load a newly installed version. For manual deployment, use the matching Revit-year package only.
 
 ## About Reeviz
 
-Use **About Reeviz** to:
-
-- Check the installed Reeviz version/build channel.
-- Review validated license information, including edition, expiry/remaining days, Machine Code and enabled features where available.
-- Manage Reeviz appearance/preferences.
-- Review update options.
-- Submit a bug report or suggestion.
+Review the installed version, license and activation status, appearance preferences, update options, reporting and contributor credits.
 
 ## Licensing and Usage Data
 
@@ -101,30 +41,8 @@ Licensed operation includes background authorization checks. A previously verifi
 
 Reeviz maintains aggregate product-usage statistics for product improvement and processes them automatically in the background. Data categories, retention and network behavior are described at a higher level in the installer **Terms, Licensing, Network Checks and Privacy Notice**. The About Reeviz UI does not provide a manual usage-statistics export control.
 
-## Recommended Workflow
+## Release notes
 
-For a typical coordination project:
-
-1. Use **ProLink** to prepare and maintain the Revit link setup.
-2. Load the applicable Neevis Workspace and use **Analyzer** to review clashes affecting the Revit model.
-3. Use **NWCGo** when coordinated NWC exports must be generated from multiple target Revit models/views.
-4. Use **Portal** when Navisworks federation geometry is needed around a specific Revit scope.
-5. Resolve the issue in Revit and update the coordination information through Analyzer/Neevis as required by the project workflow.
-
-## Release Status
-
-- **ProLink** — Released
-- **NWCGo** — Released
-- **Analyzer** — BETA
-- **Portal** — BETA
-
-Beta tools are intended for active testing. Keep normal project backups and report reproducible issues with the relevant Reeviz session information where possible.
-
-## Links
-
-- GitHub Releases: `https://github.com/mustafahafaec-spec/Reeviz-Releases`
-- LinkedIn: `https://www.linkedin.com/in/mustafahaf/`
-
-## Copyright
+See [Reeviz v0.4.0 release notes](Release%20Notes/RELEASE_NOTES_v0.4.0.md) for changes and known issues.
 
 Copyright © 2026 Mustafa Hesham. All rights reserved.
