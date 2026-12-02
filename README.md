@@ -43,7 +43,7 @@ Reeviz maintains aggregate product-usage statistics for product improvement and 
 
 ## Release notes
 
-See [Reeviz v0.4.0 release notes](Release%20Notes/RELEASE_NOTES_v0.4.0.md) for changes and known issues.
+See [Reeviz v0.4.0 release notes] for changes and known issues.
 
 Copyright © 2026 Mustafa Hesham. All rights reserved.
 
