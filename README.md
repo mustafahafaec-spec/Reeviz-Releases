@@ -1,4 +1,4 @@
-# Reeviz v0.4.1
+# Reeviz v0.4.2
 
 Reeviz is an Autodesk Revit add-in for model coordination, link management, Navisworks export, BIM quality auditing, parameter management and COBie data extraction.
 
@@ -7,7 +7,7 @@ Reeviz is an Autodesk Revit add-in for model coordination, link management, Navi
 - Autodesk Revit 2021–2026 on Windows x64.
 - Revit 2021–2024: .NET Framework 4.8; Revit 2025: .NET 8; Revit 2026: modern Windows runtime target (default .NET 10).
 - Dedicated Revit 2025.5 compatibility is not claimed.
-- Portal: compatible Neevis version **v1.11.4**.
+- Portal: compatible Neevis version **v1.11.5**.
 
 ## Reeviz tools
 
@@ -25,9 +25,15 @@ Beta features are available for wider testing. Review results on appropriate pro
 
 New Profile (+) creates a separate named configuration without overwriting an existing profile. Auditor starts with default criteria; COBie creates a new setup; ParaFill, ParaKit and NWCGo save the current configuration/import rows into a new profile.
 
+Saved profiles load automatically when selected; reopening a profile-based tool restores its latest saved selection (where applicable) or its normal default configuration. External profile import remains a separate action.
+
 ## Installation
 
-Obtain the Reeviz v0.4.1 installer from the [official release repository](https://github.com/mustafahafaec-spec/Reeviz-Releases) when available. Choose the supported Revit versions installed on your computer. Reeviz uses per-host, side-by-side installation; restart Revit to load a newly installed version. For manual deployment, use the matching Revit-year package only.
+Obtain the Reeviz v0.4.2 installer from the [official release repository](https://github.com/mustafahafaec-spec/Reeviz-Releases) when available. Choose the supported Revit versions installed on your computer. Reeviz uses per-host, side-by-side installation; restart Revit to load a newly installed version. For manual deployment, use the matching Revit-year package only.
+
+## Developer build commands
+
+The private source checkout includes [Developer](Developer/) CMD launchers for Debug, Direct and full protected Public Release builds. Build failures create a TXT diagnostic report in Windows Documents.
 
 ## About Reeviz
 
@@ -43,7 +49,7 @@ Reeviz maintains aggregate product-usage statistics for product improvement and 
 
 ## Release notes
 
-See [Reeviz v0.4.1 release notes](Release%20Notes/RELEASE_NOTES_v0.4.1.md) for changes and known issues.
+See [Reeviz v0.4.2 release notes](Release%20Notes/RELEASE_NOTES_v0.4.2.md) for changes and known issues.
 
 Copyright © 2026 Mustafa Hesham. All rights reserved.
 
