@@ -1,4 +1,4 @@
-# Reeviz v0.4.3
+# Reeviz v0.4.4
 
 Reeviz is an Autodesk Revit add-in for model coordination, link management, Navisworks export, BIM quality auditing, parameter management and COBie data extraction.
 
@@ -15,7 +15,7 @@ Reeviz is an Autodesk Revit add-in for model coordination, link management, Navi
 | --- | --- |
 | Portal | Connect Revit and Navisworks, transfer temporary coordination geometry or permanent Direct Shapes, Masses and native Floors. Point Cloud and native Ducts, Pipes and Conduits are BETA. |
 | ProLink | Add, organize, reload and replace RVT links from local files, Autodesk cloud sources and Desktop Connector; manage placement, worksets and link metadata. |
-| NWCGo | Prepare 3D views, export NWC files across multiple models, manage export profiles and scheduled tasks. |
+| NWCGo | Prepare 3D views and export NWC files across multiple models or from the open model, including a separate NWC per linked model; manage export profiles and scheduled tasks. |
 | Auditor (BETA) | Audit model quality, parameters and families using configurable weighted criteria and exportable findings; includes Design Options and Phases checks. Model Size Intelligence is coming soon. |
 | ParaKit | Manage shared, project and family parameters, category bindings, and Excel/TXT import/export workflows. |
 | ParaFill (BETA) | Fill existing parameters using reusable selection pools, profiles, Excel and supported equation/room/key workflows. |
@@ -31,11 +31,7 @@ COBie Extractor requires a valid Document Owner email before saving a setup or e
 
 ## Installation
 
-Obtain the Reeviz v0.4.3 installer from the [official release repository](https://github.com/mustafahafaec-spec/Reeviz-Releases) when available. Choose the supported Revit versions installed on your computer. Reeviz uses per-host, side-by-side installation; restart Revit to load a newly installed version. For manual deployment, use the matching Revit-year package only.
-
-## Developer build commands
-
-The private source checkout includes [Developer](Developer/) CMD launchers for Debug, Direct and full protected Public Release builds. Build failures create a TXT diagnostic report in Windows Documents.
+Obtain the Reeviz v0.4.4 installer from the [official release repository](https://github.com/mustafahafaec-spec/Reeviz-Releases) when available. Choose the supported Revit versions installed on your computer. Reeviz uses per-host, side-by-side installation; restart Revit to load a newly installed version. For manual deployment, use the matching Revit-year package only.
 
 ## About Reeviz
 
@@ -51,7 +47,7 @@ Reeviz maintains aggregate product-usage statistics for product improvement and 
 
 ## Release notes
 
-See [Reeviz v0.4.3 release notes](Release%20Notes/RELEASE_NOTES_v0.4.3.md) for changes and known issues.
+See [Reeviz v0.4.4 release notes](Release%20Notes/RELEASE_NOTES_v0.4.4.md) for changes and known issues.
 
 Copyright © 2026 Mustafa Hesham. All rights reserved.
 
