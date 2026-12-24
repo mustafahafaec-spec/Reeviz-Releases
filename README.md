@@ -1,4 +1,4 @@
-# Reeviz v0.5.4
+# Reeviz v0.5.5
 
 Reeviz is an Autodesk Revit add-in for model coordination, link management, Navisworks export, road and landscape modeling, BIM quality auditing, parameter management and COBie data extraction.
 
@@ -32,7 +32,7 @@ COBie Extractor requires a valid Document Owner email before saving a setup or e
 
 ## Installation
 
-Obtain the Reeviz v0.5.4 installer from the [official release repository](https://github.com/mustafahafaec-spec/Reeviz-Releases) when available. Choose the supported Revit versions installed on your computer. Reeviz uses per-host, side-by-side installation; restart Revit to load a newly installed version. For manual deployment, use the matching Revit-year package only.
+Obtain the Reeviz v0.5.5 installer from the [official release repository](https://github.com/mustafahafaec-spec/Reeviz-Releases) when available. Choose the supported Revit versions installed on your computer. Reeviz uses per-host, side-by-side installation; restart Revit to load a newly installed version. For manual deployment, use the matching Revit-year package only.
 
 ## About Reeviz
 
@@ -48,7 +48,7 @@ Reeviz maintains aggregate product-usage statistics for product improvement and 
 
 ## Release notes
 
-See [Reeviz v0.5.4 release notes](Release%20Notes/RELEASE_NOTES_v0.5.4.md) for changes and known issues.
+See [Reeviz v0.5.5 release notes](Release%20Notes/RELEASE_NOTES_v0.5.5.md) for changes and known issues.
 
 Copyright © 2026 Mustafa Hesham. All rights reserved.
 
